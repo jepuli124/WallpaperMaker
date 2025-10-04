@@ -160,11 +160,11 @@ def png_to_multipage_pdf_with_overlap_visual(input_png, output_pdf, pages_per_ro
 # Example usage
 if __name__ == "__main__":
     # Convert PNG to PDF with 2x2 grid and 3% overlap
-    inputPath = "input/BluePrinceCUp.png"
+    inputPath = "input/BluePrinceCUp.png" 
     outputPath = "output/output.pdf"
     png_to_multipage_pdf_with_overlap(inputPath, outputPath, 
-                                     pages_per_row=3, pages_per_column=2, 
-                                     overlap_percent=3)
+                                     pages_per_row=4, pages_per_column=4, 
+                                     overlap_percent=1)
     
     # For a different overlap percentage
     # png_to_multipage_pdf_with_overlap("input.png", "output.pdf", 
