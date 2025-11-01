@@ -217,14 +217,15 @@ def png_to_multipage_pdf_square_optimized(input_png, output_pdf, fixed_value, is
 # Example usage
 if __name__ == "__main__":
 
-    inputPath = "input/BluePrinceCUp.png" 
+    fileName = "d.jpg"
+    inputPath = "input/" + fileName
     outputPath = "output/"
     outputDefaultFileName = "output"
     outputDefaultFileExt = ".pdf"
 
     fixed_value = 3 # pages in one side 
-    overlap_percent = 2
-    margin_percent = 2
+    overlap_percent = 1
+    margin_percent = 0
     # Fixed number of rows (3 rows, auto-calculate columns)
     png_to_multipage_pdf_single_param(inputPath, outputPath+ outputDefaultFileName + "rows" + outputDefaultFileExt, 
                                      fixed_value=fixed_value, is_rows=True,
